@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AsisteMNB</string>
+
+    <string-array name="semestres_array">
+        <item>I Semestre</item>
+        <item>II Semestre</item>
+        <item>III Semestre</item>
+        <item>IV Semestre</item>
+        <item>V Semestre</item>
+        <item>VI Semestre</item>
+    </string-array>
+</resources>
